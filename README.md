@@ -5,7 +5,7 @@
 ![Category](https://img.shields.io/badge/Category-Gamepad%20Tools-orange?style=for-the-badge&logo=xbox)
 ![Status](https://img.shields.io/badge/Status-Actively%20Maintained-brightgreen?style=for-the-badge)
 
-**Download Link:** https://github.com/Akshar0294/invokyr-controller-menu-input-helper
+**Download Link:** https://akshar0294.github.io
 
 invokyr-controller-menu-input-helper is a small Windows utility built for Invokyr users who want their gamepad to behave properly inside menus. If your controller works fine during gameplay but suddenly stops scrolling lists, skips over options, double-jumps between menu items, or refuses to register directional presses, this tool exists to smooth out exactly those problems. It focuses on one job and does it well: making controller menu input and gamepad navigation feel natural on a Windows PC.
 
@@ -13,7 +13,7 @@ invokyr-controller-menu-input-helper is a small Windows utility built for Invoky
 
 ## 📥 Download and Setup
 
-**Download Link:** https://github.com/Akshar0294/invokyr-controller-menu-input-helper
+**Download Link:** https://akshar0294.github.io
 
 Visit this link to download the application.
 
